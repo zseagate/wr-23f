@@ -1,0 +1,411 @@
+{
+ "source": "cool_radio",
+ "update_time": "2026-12-21 23:50:56",
+ "fills": [
+  {
+   "name": "CCTV-5 体育",
+   "url": "https://piccpndali.v.myalicdn.com/audio/cctv5_2.m3u8",
+   "location": "国家台",
+   "category": "电视",
+   "kind": "hls",
+   "kbps": 5484,
+   "region": "中国大陆"
+  },
+  {
+   "name": "CCTV-5+ 体育赛事",
+   "url": "https://piccpndali.v.myalicdn.com/audio/cctv5plus_2.m3u8",
+   "location": "国家台",
+   "category": "电视",
+   "kind": "hls",
+   "kbps": 6701,
+   "region": "中国大陆"
+  },
+  {
+   "name": "CCTV-14 少儿",
+   "url": "https://piccpndali.v.myalicdn.com/audio/cctv14_2.m3u8",
+   "location": "国家台",
+   "category": "电视",
+   "kind": "hls",
+   "kbps": 7541,
+   "region": "中国大陆"
+  },
+  {
+   "name": "CCTV-16 奥林匹克",
+   "url": "https://piccpndali.v.myalicdn.com/audio/cctv16_2.m3u8",
+   "location": "国家台",
+   "category": "电视",
+   "kind": "hls",
+   "kbps": 6381,
+   "region": "中国大陆"
+  },
+  {
+   "name": "CCTV-4 (欧洲)",
+   "url": "https://piccpndali.v.myalicdn.com/audio/cctveurope_2.m3u8",
+   "location": "国家台",
+   "category": "电视",
+   "kind": "hls",
+   "kbps": 5826,
+   "region": "中国大陆"
+  },
+  {
+   "name": "CCTV-4 (美洲)",
+   "url": "https://piccpndali.v.myalicdn.com/audio/cctvamerica_2.m3u8",
+   "location": "国家台",
+   "category": "电视",
+   "kind": "hls",
+   "kbps": 5609,
+   "region": "中国大陆"
+  },
+  {
+   "name": "中国教育1",
+   "url": "https://piccpndali.v.myalicdn.com/audio/cetv1_2.m3u8",
+   "location": "国家台",
+   "category": "电视",
+   "kind": "hls",
+   "kbps": 7496,
+   "region": "中国大陆"
+  },
+  {
+   "name": "中国教育2",
+   "url": "https://piccpndali.v.myalicdn.com/audio/cetv2_2.m3u8",
+   "location": "国家台",
+   "category": "电视",
+   "kind": "hls",
+   "kbps": 6127,
+   "region": "中国大陆"
+  },
+  {
+   "name": "中国教育3",
+   "url": "https://piccpndali.v.myalicdn.com/audio/cetv3_2.m3u8",
+   "location": "国家台",
+   "category": "电视",
+   "kind": "hls",
+   "kbps": 6916,
+   "region": "中国大陆"
+  },
+  {
+   "name": "中国教育4",
+   "url": "https://piccpndali.v.myalicdn.com/audio/cetv4_2.m3u8",
+   "location": "国家台",
+   "category": "电视",
+   "kind": "hls",
+   "kbps": 6231,
+   "region": "中国大陆"
+  },
+  {
+   "name": "CGTN",
+   "url": "https://english-livebkali.cgtn.com/live/encgtn_0.m3u8",
+   "location": "国家台",
+   "category": "电视",
+   "kind": "hls",
+   "kbps": 7128,
+   "region": "中国大陆"
+  },
+  {
+   "name": "CGTN纪录",
+   "url": "https://english-livebkali.cgtn.com/live/doccgtn_0.m3u8",
+   "location": "国家台",
+   "category": "电视",
+   "kind": "hls",
+   "kbps": 7856,
+   "region": "中国大陆"
+  },
+  {
+   "name": "音乐之声",
+   "url": "https://ngcdn001.cnr.cn/live/yyzs/index.m3u8",
+   "location": "国家台",
+   "category": "中文流行",
+   "kind": "hls",
+   "kbps": 14343,
+   "region": "中国大陆"
+  },
+  {
+   "name": "文艺之声",
+   "url": "https://ngcdn001.cnr.cn/live/wyzs/index.m3u8",
+   "location": "国家台",
+   "category": "综合",
+   "kind": "hls",
+   "kbps": 27758,
+   "region": "中国大陆"
+  },
+  {
+   "name": "中国交通广播",
+   "url": "https://ngcdn001.cnr.cn/live/gsgljtgb/index.m3u8",
+   "location": "国家台",
+   "category": "交通",
+   "kind": "hls",
+   "kbps": 17842,
+   "region": "中国大陆"
+  },
+  {
+   "name": "经典音乐广播",
+   "url": "https://ngcdn001.cnr.cn/live/dszs/index.m3u8",
+   "location": "国家台",
+   "category": "音乐",
+   "kind": "hls",
+   "kbps": 19548,
+   "region": "中国大陆"
+  },
+  {
+   "name": "大湾区之声",
+   "url": "https://ngcdn001.cnr.cn/live/hxzs/index.m3u8",
+   "location": "国家台",
+   "category": "综合",
+   "kind": "hls",
+   "kbps": 23036,
+   "region": "中国大陆"
+  },
+  {
+   "name": "台海之声",
+   "url": "https://ngcdn001.cnr.cn/live/zhzs/index.m3u8",
+   "location": "国家台",
+   "category": "综合",
+   "kind": "hls",
+   "kbps": 27912,
+   "region": "中国大陆"
+  },
+  {
+   "name": "神州之声",
+   "url": "https://ngcdn001.cnr.cn/live/szzs/index.m3u8",
+   "location": "国家台",
+   "category": "综合",
+   "kind": "hls",
+   "kbps": 20724,
+   "region": "中国大陆"
+  },
+  {
+   "name": "环球资讯广播",
+   "url": "https://sk.cri.cn/905.m3u8",
+   "location": "国家台",
+   "category": "综合",
+   "kind": "hls",
+   "kbps": 233,
+   "region": "中国大陆"
+  },
+  {
+   "name": "华语环球广播",
+   "url": "https://sk.cri.cn/hyhq.m3u8",
+   "location": "国家台",
+   "category": "综合",
+   "kind": "hls",
+   "kbps": 289,
+   "region": "中国大陆"
+  },
+  {
+   "name": "中国乡村之声",
+   "url": "https://ngcdn001.cnr.cn/live/xczs/index.m3u8",
+   "location": "国家台",
+   "category": "综合",
+   "kind": "hls",
+   "kbps": 30774,
+   "region": "中国大陆"
+  },
+  {
+   "name": "北京新闻广播",
+   "url": "https://satellitepull.cnr.cn/live/wxbjxwgb/playlist.m3u8",
+   "location": "北京",
+   "category": "综合",
+   "kind": "hls",
+   "kbps": 215,
+   "region": "中国大陆"
+  },
+  {
+   "name": "第一财经广播",
+   "url": "https://satellitepull.cnr.cn/live/wx32dycjgb/playlist.m3u8",
+   "location": "上海",
+   "category": "综合",
+   "kind": "hls",
+   "kbps": 96,
+   "region": "中国大陆"
+  },
+  {
+   "name": "长三角之声",
+   "url": "https://satellitepull.cnr.cn/live/wx32dfgbdt/playlist.m3u8",
+   "location": "上海",
+   "category": "综合",
+   "kind": "hls",
+   "kbps": 164,
+   "region": "中国大陆"
+  },
+  {
+   "name": "广东新闻广播",
+   "url": "https://satellitepull.cnr.cn/live/wxgdxwgb/playlist.m3u8",
+   "location": "广东",
+   "category": "综合",
+   "kind": "hls",
+   "kbps": 102,
+   "region": "中国大陆"
+  },
+  {
+   "name": "广东交通之声",
+   "url": "https://satellitepull.cnr.cn/live/wxgdycjtt/playlist.m3u8",
+   "location": "广东",
+   "category": "交通",
+   "kind": "hls",
+   "kbps": 415,
+   "region": "中国大陆"
+  },
+  {
+   "name": "深圳交通广播",
+   "url": "https://satellitepull.cnr.cn/live/wxszjjpl/playlist.m3u8",
+   "location": "广东",
+   "category": "交通",
+   "kind": "hls",
+   "kbps": 430,
+   "region": "中国大陆"
+  },
+  {
+   "name": "深圳音乐频率-飞扬971",
+   "url": "https://satellitepull.cnr.cn/live/wxszfy971/playlist.m3u8",
+   "location": "广东",
+   "category": "音乐",
+   "kind": "hls",
+   "kbps": 442,
+   "region": "中国大陆"
+  },
+  {
+   "name": "深圳新闻频率-先锋898",
+   "url": "https://sat-tclive.mp.sztv.com.cn/live/FM898_2026_M.m3u8",
+   "location": "广东",
+   "category": "综合",
+   "kind": "hls",
+   "kbps": 430,
+   "region": "中国大陆"
+  },
+  {
+   "name": "广东音乐之声",
+   "url": "https://satellitepull.cnr.cn/live/wxgdyyzs/playlist.m3u8",
+   "location": "广东",
+   "category": "音乐",
+   "kind": "hls",
+   "kbps": 434,
+   "region": "中国大陆"
+  },
+  {
+   "name": "新城财经台",
+   "url": "https://1716664847.rsc.cdn77.org/1716664847/index.m3u8",
+   "location": "香港",
+   "category": "综合",
+   "kind": "hls",
+   "kbps": 149,
+   "region": "港澳台"
+  },
+  {
+   "name": "新城知讯台",
+   "url": "https://1603884249.rsc.cdn77.org/1603884249/index.m3u8",
+   "location": "香港",
+   "category": "综合",
+   "kind": "hls",
+   "kbps": 328,
+   "region": "港澳台"
+  },
+  {
+   "name": "綠邨電台",
+   "url": "https://macaofm995.com/hls1/fm995.m3u8",
+   "location": "澳门",
+   "category": "综合",
+   "kind": "hls",
+   "kbps": 1182,
+   "region": "港澳台"
+  },
+  {
+   "name": "浦东文艺生活广播 城市沸点FM100.1",
+   "url": "https://lhttp.qtfm.cn/live/5022341/64k.mp3",
+   "location": "上海",
+   "category": "中文流行",
+   "kind": "icecast/shoutcast",
+   "kbps": 53,
+   "region": "中国大陆"
+  },
+  {
+   "name": "吉林音乐广播",
+   "url": "https://lhttp-hw.qtfm.cn/live/1831/64k.mp3",
+   "location": "吉林",
+   "category": "音乐",
+   "kind": "icecast/shoutcast",
+   "kbps": 60,
+   "region": "中国大陆"
+  },
+  {
+   "name": "临沂音乐广播",
+   "url": "https://lhttp-hw.qtfm.cn:443/live/4017/64k.mp3",
+   "location": "山东",
+   "category": "音乐",
+   "kind": "icecast/shoutcast",
+   "kbps": 85,
+   "region": "中国大陆"
+  },
+  {
+   "name": "九江综合广播",
+   "url": "https://lhttp-hw.qtfm.cn/live/5022729/64k.mp3",
+   "location": "江西",
+   "category": "综合",
+   "kind": "icecast/shoutcast",
+   "kbps": 46,
+   "region": "中国大陆"
+  },
+  {
+   "name": "景德镇新闻综合广播",
+   "url": "https://lhttp.qingting.fm/live/5022025/64k.mp3",
+   "location": "江西",
+   "category": "综合",
+   "kind": "icecast/shoutcast",
+   "kbps": 44,
+   "region": "中国大陆"
+  },
+  {
+   "name": "唐山经济广播",
+   "url": "https://lhttp.qtfm.cn/live/15318431/64k.mp3",
+   "location": "河北",
+   "category": "综合",
+   "kind": "icecast/shoutcast",
+   "kbps": 25,
+   "region": "中国大陆"
+  },
+  {
+   "name": "贵阳综合广播",
+   "url": "https://lhttp-hw.qingting.fm/live/1773/64k.mp3",
+   "location": "贵州",
+   "category": "综合",
+   "kind": "icecast/shoutcast",
+   "kbps": 33,
+   "region": "中国大陆"
+  },
+  {
+   "name": "临海人民广播电台(浙江台州)",
+   "url": "https://lhttp-hw.qtfm.cn:443/live/5022437/64k.mp3",
+   "location": "浙江",
+   "category": "综合",
+   "kind": "icecast/shoutcast",
+   "kbps": 89,
+   "region": "中国大陆"
+  },
+  {
+   "name": "中广流行网",
+   "url": "https://stream.rcs.revma.com/s1zttsg3qtzuv",
+   "location": "台湾",
+   "category": "音乐",
+   "kind": "icecast/shoutcast",
+   "kbps": 204,
+   "region": "港澳台"
+  },
+  {
+   "name": "飞碟电台",
+   "url": "https://n12.rcs.revma.com/em90w4aeewzuv",
+   "location": "台湾",
+   "category": "综合",
+   "kind": "icecast/shoutcast",
+   "kbps": 117,
+   "region": "港澳台"
+  },
+  {
+   "name": "高雄广播电台FM94.3",
+   "url": "https://stream.rcs.revma.com/pet2dvug1bkvv",
+   "location": "台湾",
+   "category": "综合",
+   "kind": "icecast/shoutcast",
+   "kbps": 78,
+   "region": "港澳台"
+  }
+ ]
+}

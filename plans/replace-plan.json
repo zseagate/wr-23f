@@ -1,0 +1,292 @@
+{
+  "generated": "2026-12-02 16:54:36",
+  "device_total": 139,
+  "dead_count": 29,
+  "replace": [
+    {
+      "device_index": 44,
+      "old_name": "SBS 澳大利亚SBS Radio 1",
+      "old_url": "https://sbs-hls.streamguys1.com/hls/sbs1/playlist.m3u8",
+      "new_name": "SBS 澳大利亚SBS Radio 1",
+      "new_url": "https://sbs-hls.streamguys1.com/hls/sbs1/playlist.m3u8",
+      "source_project": "manual/sbs",
+      "source_name": "SBS Radio 1",
+      "kbps": 0,
+      "ct": ""
+    },
+    {
+      "device_index": 52,
+      "old_name": "CNR3音乐之声",
+      "old_url": "http://ngcdn003.cnr.cn/live/yyzs/index.m3u8",
+      "new_name": "CNR3音乐之声",
+      "new_url": "http://ytcast2.radio.cn/110/radios/30641/index_30641.m3u8?type=1&key=acbcd3f0e3317774765318c86bb989f9&time=6b0fac36",
+      "source_project": "mygo-cnradio",
+      "source_name": "音乐之声",
+      "kbps": 2928,
+      "ct": "m3u8"
+    },
+    {
+      "device_index": 53,
+      "old_name": "CNR4经典音乐广播",
+      "old_url": "http://ngcdn004.cnr.cn/live/dszs/index.m3u8",
+      "new_name": "CNR4经典音乐广播",
+      "new_url": "http://ytcast2.radio.cn/110/radios/30642/index_30642.m3u8?type=1&key=28f18f2f80f4f85fa60a0e3d0a75e677&time=6b0fac36",
+      "source_project": "mygo-cnradio",
+      "source_name": "经典音乐广播",
+      "kbps": 1890,
+      "ct": "m3u8"
+    },
+    {
+      "device_index": 54,
+      "old_name": "CNR5台海之声",
+      "old_url": "http://ngcdn005.cnr.cn/live/zhzs/index.m3u8",
+      "new_name": "CNR5台海之声",
+      "new_url": "http://ytcast2.radio.cn/110/radios/30643/index_30643.m3u8?type=1&key=f759c38b414f19c22e90d8315e87b869&time=6b0fac36",
+      "source_project": "mygo-cnradio",
+      "source_name": "台海之声",
+      "kbps": 2283,
+      "ct": "m3u8"
+    },
+    {
+      "device_index": 55,
+      "old_name": "CNR6神州之声",
+      "old_url": "http://ngcdn006.cnr.cn/live/szzs/index.m3u8",
+      "new_name": "CNR6神州之声",
+      "new_url": "http://ytcast2.radio.cn/110/radios/30644/index_30644.m3u8?type=1&key=58bad03080459b2feac8f1e14bae973b&time=6b0fac36",
+      "source_project": "mygo-cnradio",
+      "source_name": "神州之声",
+      "kbps": 1905,
+      "ct": "m3u8"
+    },
+    {
+      "device_index": 56,
+      "old_name": "CNR7大湾区之声",
+      "old_url": "http://ngcdn007.cnr.cn/live/hxzs/index.m3u8",
+      "new_name": "CNR7大湾区之声",
+      "new_url": "http://ytcast2.radio.cn/110/radios/30645/index_30645.m3u8?type=1&key=5aae6d031f158056129dd52ff99b8c95&time=6b0fac36",
+      "source_project": "mygo-cnradio",
+      "source_name": "大湾区之声",
+      "kbps": 1668,
+      "ct": "m3u8"
+    },
+    {
+      "device_index": 58,
+      "old_name": "CNR9文艺之声",
+      "old_url": "http://ngcdn009.cnr.cn/live/wyzs/index.m3u8",
+      "new_name": "CNR9文艺之声",
+      "new_url": "http://ytcast2.radio.cn/110/radios/30648/index_30648.m3u8?type=1&key=40e8f7e3112cee005305a38a624e9a5d&time=6b0fac36",
+      "source_project": "mygo-cnradio",
+      "source_name": "文艺之声",
+      "kbps": 1683,
+      "ct": "m3u8"
+    },
+    {
+      "device_index": 59,
+      "old_name": "CNR10老年之声",
+      "old_url": "http://ngcdn010.cnr.cn/live/lnzs/index.m3u8",
+      "new_name": "CNR10老年之声",
+      "new_url": "http://ytcast2.radio.cn/110/radios/30649/index_30649.m3u8?type=1&key=08a7d477d7a2e07ad3f389d4fb4b026f&time=6b0fac36",
+      "source_project": "mygo-cnradio",
+      "source_name": "老年之声",
+      "kbps": 1873,
+      "ct": "m3u8"
+    },
+    {
+      "device_index": 60,
+      "old_name": "CNR11藏语广播",
+      "old_url": "http://ngcdn011.cnr.cn/live/zygb/index.m3u8",
+      "new_name": "CNR11藏语广播",
+      "new_url": "http://ytcast2.radio.cn/110/radios/30650/index_30650.m3u8?type=1&key=df7130fb4d90b7a2466e827e8ccd0a0e&time=6b0fac36",
+      "source_project": "mygo-cnradio",
+      "source_name": "藏语广播",
+      "kbps": 491,
+      "ct": "m3u8"
+    },
+    {
+      "device_index": 62,
+      "old_name": "CNR13维语广播",
+      "old_url": "http://ngcdn013.cnr.cn/live/wygb/index.m3u8",
+      "new_name": "CNR13维语广播",
+      "new_url": "http://ytcast2.radio.cn/110/radios/30651/index_30651.m3u8?type=1&key=60575c2a4ff65a6448381833f48b2f70&time=6b0fac36",
+      "source_project": "mygo-cnradio",
+      "source_name": "维吾尔语广播",
+      "kbps": 1354,
+      "ct": "m3u8"
+    },
+    {
+      "device_index": 65,
+      "old_name": "CNR16中国乡村之声",
+      "old_url": "http://ngcdn016.cnr.cn/live/xczs/index.m3u8",
+      "new_name": "CNR16中国乡村之声",
+      "new_url": "http://ytcast2.radio.cn/110/radios/30654/index_30654.m3u8?type=1&key=10ccb1fa44c96d0b4976711194f16f4e&time=6b0fac36",
+      "source_project": "mygo-cnradio",
+      "source_name": "中国乡村之声",
+      "kbps": 1110,
+      "ct": "m3u8"
+    },
+    {
+      "device_index": 66,
+      "old_name": "CNR17哈萨克语广播",
+      "old_url": "http://ngcdn017.cnr.cn/live/hygb/index.m3u8",
+      "new_name": "CNR17哈萨克语广播",
+      "new_url": "http://ytcast2.radio.cn/110/radios/30655/index_30655.m3u8?type=1&key=8dc92ade5be8db6630909b5ab7a3e978&time=6b0fac36",
+      "source_project": "mygo-cnradio",
+      "source_name": "哈萨克语广播",
+      "kbps": 349,
+      "ct": "m3u8"
+    },
+    {
+      "device_index": 72,
+      "old_name": "香港电台第六台",
+      "old_url": "https://rthkaudio6cnr-lh.akamaihd.net/i/radio6cnr_1@575604/master.m3u8",
+      "new_name": "香港电台第六台",
+      "new_url": "https://rthkradiocnrhk-live.akamaized.net/hls/live/2046111/radiocnrhk/master.m3u8",
+      "source_project": "receiver",
+      "source_name": "RTHK Radio 6 央廣香港之聲",
+      "kbps": 185,
+      "ct": "m3u8"
+    },
+    {
+      "device_index": 92,
+      "old_name": "BBC Radio 1",
+      "old_url": "https://stream.live.vc.bbcmedia.co.uk/bbc_radio_one",
+      "new_name": "BBC Radio 1",
+      "new_url": "https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/cf/bbc_radio_one.m3u8",
+      "source_project": "receiver",
+      "source_name": "BBC Radio 1",
+      "kbps": 180,
+      "ct": "m3u8"
+    },
+    {
+      "device_index": 93,
+      "old_name": "BBC Radio 2",
+      "old_url": "https://stream.live.vc.bbcmedia.co.uk/bbc_radio_two",
+      "new_name": "BBC Radio 2",
+      "new_url": "https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/cf/bbc_radio_two.m3u8",
+      "source_project": "receiver",
+      "source_name": "BBC Radio 2",
+      "kbps": 386,
+      "ct": "m3u8"
+    },
+    {
+      "device_index": 94,
+      "old_name": "BBC Radio 3",
+      "old_url": "https://stream.live.vc.bbcmedia.co.uk/bbc_radio_three",
+      "new_name": "BBC Radio 3",
+      "new_url": "https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/cf/bbc_radio_three.m3u8",
+      "source_project": "manual/bbc-simulcast",
+      "source_name": "BBC Radio 3",
+      "kbps": 0,
+      "ct": ""
+    },
+    {
+      "device_index": 95,
+      "old_name": "BBC Radio 4 FM",
+      "old_url": "https://stream.live.vc.bbcmedia.co.uk/bbc_radio_fourfm",
+      "new_name": "BBC Radio 4 FM",
+      "new_url": "https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/cf/bbc_radio_fourfm.m3u8",
+      "source_project": "manual/bbc-simulcast",
+      "source_name": "BBC Radio 4",
+      "kbps": 0,
+      "ct": ""
+    },
+    {
+      "device_index": 96,
+      "old_name": "BBC Radio 5 live",
+      "old_url": "https://stream.live.vc.bbcmedia.co.uk/bbc_radio_five_live_online_nonuk",
+      "new_name": "BBC Radio 5 live",
+      "new_url": "https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/cf/bbc_radio_five_live.m3u8",
+      "source_project": "manual/bbc-simulcast",
+      "source_name": "BBC Radio 5 Live",
+      "kbps": 0,
+      "ct": ""
+    },
+    {
+      "device_index": 97,
+      "old_name": "BBC Radio 6 Music",
+      "old_url": "https://stream.live.vc.bbcmedia.co.uk/bbc_6music",
+      "new_name": "BBC Radio 6 Music",
+      "new_url": "https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/cf/bbc_6music.m3u8",
+      "source_project": "manual/bbc-simulcast",
+      "source_name": "BBC Radio 6 Music",
+      "kbps": 0,
+      "ct": ""
+    },
+    {
+      "device_index": 99,
+      "old_name": "BBC London 94.9",
+      "old_url": "https://stream.live.vc.bbcmedia.co.uk/bbc_london",
+      "new_name": "BBC London 94.9",
+      "new_url": "https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/audio_syndication_low_sbr_v1/ak/bbc_london.m3u8",
+      "source_project": "receiver",
+      "source_name": "BBC Radio London (96k nonuk)",
+      "kbps": 196,
+      "ct": "m3u8"
+    }
+  ],
+  "unresolved": [
+    {
+      "index": 9,
+      "name": "Radio Pakistan 巴基斯坦广播电台",
+      "url": "http://203.124.35.147:8008/relay?type=http&amp;nocache=9",
+      "skytune": false,
+      "reason": "确认无替代来源（源站停播/DNS注销），建议删除"
+    },
+    {
+      "index": 10,
+      "name": "俄罗斯卫星广播电台",
+      "url": "https://riavoice.gcdn.co/voicechi",
+      "skytune": false,
+      "reason": "确认无替代来源（源站停播/DNS注销），建议删除"
+    },
+    {
+      "index": 42,
+      "name": "RTI 中央广播电台",
+      "url": "https://www.soundvideostar.com/live/\\_definst\\_/rti3/playlist.m3u8",
+      "skytune": false,
+      "reason": "确认无替代来源（源站停播/DNS注销），建议删除"
+    },
+    {
+      "index": 43,
+      "name": "1557互动音乐网",
+      "url": "https://www.soundvideostar.com/live/\\_definst\\_/rti4/playlist.m3u8",
+      "skytune": false,
+      "reason": "确认无替代来源（源站停播/DNS注销），建议删除"
+    },
+    {
+      "index": 46,
+      "name": "VOV 越南之声",
+      "url": "https://streaming1.vov.vn:8443/audio/vovvn1_vov5.stream_aac/playlist.m3u8",
+      "skytune": false,
+      "reason": "确认无替代来源（源站停播/DNS注销），建议删除"
+    },
+    {
+      "index": 47,
+      "name": "良友电台·第一台",
+      "url": "https://listen.729ly.net:8001/ly729_a",
+      "skytune": false,
+      "reason": "确认无替代来源（源站停播/DNS注销），建议删除"
+    },
+    {
+      "index": 49,
+      "name": "桃竹98.7",
+      "url": "http://stream.rcs.revma.com/m5vcf26np7zuv",
+      "skytune": false,
+      "reason": "确认无替代来源（源站停播/DNS注销），建议删除"
+    },
+    {
+      "index": 61,
+      "name": "CNR12阅读之声",
+      "url": "http://ngcdn012.cnr.cn/live/ylgb/index.m3u8",
+      "skytune": false,
+      "reason": "确认无替代来源（源站停播/DNS注销），建议删除"
+    },
+    {
+      "index": 114,
+      "name": "自由亚洲(备份)",
+      "url": "https://bbx.xmgspace.me/radio/rfa/hls/live/226232/RFALive_1/index.m3u8",
+      "skytune": false,
+      "reason": "确认无替代来源（源站停播/DNS注销），建议删除"
+    }
+  ]
+}

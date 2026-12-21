@@ -1,0 +1,5 @@
+{"name": "BBC Radio 1", "url": "https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/cf/bbc_radio_one.m3u8", "mark": "PLAY", "status": "Play state: playing", "waited": 15}
+{"name": "BBC Radio 2", "url": "https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/cf/bbc_radio_two.m3u8", "mark": "PLAY", "status": "Play state: playing", "waited": 15}
+{"name": "BBC London 94.9", "url": "https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/audio_syndication_low_sbr_v1/ak/bbc_london.m3u8", "mark": "PLAY", "status": "Play state: playing", "waited": 15}
+{"name": "BBC Radio 6 Music", "url": "https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/cf/bbc_6music.m3u8", "mark": "PLAY", "status": "Play state: playing", "waited": 20}
+{"name": "湖北经济广播", "url": "https://lhttp.qtfm.cn/live/1295/64k.mp3", "mark": "PLAY", "status": "Play state: playing", "waited": 20}

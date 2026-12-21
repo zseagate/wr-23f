@@ -1,0 +1,41 @@
+{"action": null, "name": "CNR3音乐之声", "url": "http://ytcast2.radio.cn/110/radios/30641/index_30641.m3u8?type=1&amp;key=acbcd3f0e3317774765318c86bb989f9&amp;time=6b0fac36", "mark": "PLAY", "status": "Play state: playing", "error": "n"}
+{"action": null, "name": "CNR4经典音乐广播", "url": "http://ytcast2.radio.cn/110/radios/30642/index_30642.m3u8?type=1&amp;key=28f18f2f80f4f85fa60a0e3d0a75e677&amp;time=6b0fac36", "mark": "PLAY", "status": "Play state: playing", "error": "n"}
+{"action": null, "name": "CNR5台海之声", "url": "http://ytcast2.radio.cn/110/radios/30643/index_30643.m3u8?type=1&amp;key=f759c38b414f19c22e90d8315e87b869&amp;time=6b0fac36", "mark": "PLAY", "status": "Play state: playing", "error": "n"}
+{"action": null, "name": "CNR6神州之声", "url": "http://ytcast2.radio.cn/110/radios/30644/index_30644.m3u8?type=1&amp;key=58bad03080459b2feac8f1e14bae973b&amp;time=6b0fac36", "mark": "PLAY", "status": "Play state: playing", "error": "n"}
+{"action": null, "name": "CNR7大湾区之声", "url": "http://ytcast2.radio.cn/110/radios/30645/index_30645.m3u8?type=1&amp;key=5aae6d031f158056129dd52ff99b8c95&amp;time=6b0fac36", "mark": "PLAY", "status": "Play state: playing", "error": "n"}
+{"action": null, "name": "CNR9文艺之声", "url": "http://ytcast2.radio.cn/110/radios/30648/index_30648.m3u8?type=1&amp;key=40e8f7e3112cee005305a38a624e9a5d&amp;time=6b0fac36", "mark": "PLAY", "status": "Play state: playing", "error": "n"}
+{"action": null, "name": "CNR10老年之声", "url": "http://ytcast2.radio.cn/110/radios/30649/index_30649.m3u8?type=1&amp;key=08a7d477d7a2e07ad3f389d4fb4b026f&amp;time=6b0fac36", "mark": "PLAY", "status": "Play state: playing", "error": "n"}
+{"action": null, "name": "CNR11藏语广播", "url": "http://ytcast2.radio.cn/110/radios/30650/index_30650.m3u8?type=1&amp;key=df7130fb4d90b7a2466e827e8ccd0a0e&amp;time=6b0fac36", "mark": "PLAY", "status": "Play state: playing", "error": "n"}
+{"action": null, "name": "CNR13维语广播", "url": "http://ytcast2.radio.cn/110/radios/30651/index_30651.m3u8?type=1&amp;key=60575c2a4ff65a6448381833f48b2f70&amp;time=6b0fac36", "mark": "PLAY", "status": "Play state: playing", "error": "n"}
+{"action": null, "name": "CNR16中国乡村之声", "url": "http://ytcast2.radio.cn/110/radios/30654/index_30654.m3u8?type=1&amp;key=10ccb1fa44c96d0b4976711194f16f4e&amp;time=6b0fac36", "mark": "PLAY", "status": "Play state: playing", "error": "n"}
+{"action": null, "name": "CNR17哈萨克语广播", "url": "http://ytcast2.radio.cn/110/radios/30655/index_30655.m3u8?type=1&amp;key=8dc92ade5be8db6630909b5ab7a3e978&amp;time=6b0fac36", "mark": "PLAY", "status": "Play state: playing", "error": "n"}
+{"action": null, "name": "香港电台第六台", "url": "https://rthkradiocnrhk-live.akamaized.net/hls/live/2046111/radiocnrhk/master.m3u8", "mark": "PLAY", "status": "Play state: playing", "error": "n"}
+{"action": null, "name": "BBC Radio 1", "url": "http://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/cf/bbc_radio_one.m3u8", "mark": "CONN", "status": "Play state: connecting to server", "error": "n"}
+{"action": null, "name": "BBC Radio 2", "url": "http://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/cf/bbc_radio_two.m3u8", "mark": "CONN", "status": "Play state: connecting to server", "error": "n"}
+{"action": null, "name": "BBC Radio 3", "url": "https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/cf/bbc_radio_three.m3u8", "mark": "PLAY", "status": "Play state: playing", "error": "n"}
+{"action": null, "name": "BBC Radio 4 FM", "url": "https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/cf/bbc_radio_fourfm.m3u8", "mark": "PLAY", "status": "Play state: playing", "error": "n"}
+{"action": null, "name": "BBC Radio 5 live", "url": "https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/cf/bbc_radio_five_live.m3u8", "mark": "PLAY", "status": "Play state: playing", "error": "n"}
+{"action": null, "name": "BBC Radio 6 Music", "url": "https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/cf/bbc_6music.m3u8", "mark": "CONN", "status": "Play state: buffering", "error": "n"}
+{"action": null, "name": "BBC London 94.9", "url": "http://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/audio_syndication_low_sbr_v1/ak/bbc_london.m3u8", "mark": "CONN", "status": "Play state: connecting to server", "error": "n"}
+{"action": null, "name": "延吉阿里郎之声朝鲜语广播", "url": "https://lhttp.qtfm.cn/live/5022144/64k.mp3", "mark": "PLAY", "status": "Play state: playing", "error": "n"}
+{"action": null, "name": "胶州私家车87.5", "url": "https://lhttp.qtfm.cn/live/20211644/64k.mp3", "mark": "PLAY", "status": "Play state: playing", "error": "n"}
+{"action": null, "name": "郑州都市交通广播", "url": "https://lhttp.qtfm.cn/live/1211/64k.mp3", "mark": "PLAY", "status": "Play state: playing", "error": "n"}
+{"action": null, "name": "891线上音乐台", "url": "https://lhttp.qtfm.cn/live/20500215/64k.mp3", "mark": "PLAY", "status": "Play state: playing", "error": "n"}
+{"action": null, "name": "和谐铁路之声", "url": "https://stream.zeno.fm/gzsk9r47sc9uv", "mark": "PLAY", "status": "Play state: playing", "error": "n"}
+{"action": null, "name": "大连音乐广播 Easy Radio", "url": "https://lhttp.qtfm.cn/live/1084/64k.mp3", "mark": "PLAY", "status": "Play state: playing", "error": "n"}
+{"action": null, "name": "常州交通广播", "url": "https://lhttp.qtfm.cn/live/2796/64k.mp3", "mark": "PLAY", "status": "Play state: playing", "error": "n"}
+{"action": null, "name": "兵团四师可克达拉综合广播", "url": "https://lhttp-hw.qtfm.cn/live/20500054/64k.mp3", "mark": "PLAY", "status": "Play state: playing", "error": "n"}
+{"action": null, "name": "福州新闻调频广播", "url": "https://lhttp.qtfm.cn/live/5025/64k.mp3", "mark": "PLAY", "status": "Play state: playing", "error": "n"}
+{"action": null, "name": "广西交通广播", "url": "https://lhttp-hw.qtfm.cn/live/1758/64k.mp3", "mark": "PLAY", "status": "Play state: playing", "error": "n"}
+{"action": null, "name": "广西综合广播 新闻910", "url": "https://lhttp-hw.qtfm.cn/live/1753/64k.mp3", "mark": "PLAY", "status": "Play state: playing", "error": "n"}
+{"action": null, "name": "常州音乐广播", "url": "https://lhttp-hw.qtfm.cn/live/2799/64k.mp3", "mark": "PLAY", "status": "Play state: playing", "error": "n"}
+{"action": null, "name": "济南文艺广播", "url": "https://lhttp.qtfm.cn/live/1670/64k.mp3", "mark": "PLAY", "status": "Play state: playing", "error": "n"}
+{"action": null, "name": "合肥文旅广播", "url": "https://lhttp-hw.qtfm.cn/live/1961/64k.mp3", "mark": "PLAY", "status": "Play state: playing", "error": "n"}
+{"action": null, "name": "合肥文艺广播", "url": "https://lhttp-hw.qtfm.cn/live/1975/64k.mp3", "mark": "PLAY", "status": "Play state: playing", "error": "n"}
+{"action": null, "name": "湖北经济广播", "url": "https://lhttp.qtfm.cn/live/1295/64k.mp3", "mark": "CONN", "status": "Play state: buffering", "error": "n"}
+{"action": null, "name": "绍兴戏曲广播", "url": "http://lhttp.qingting.fm/live/5054/64k.mp3", "mark": "PLAY", "status": "Play state: playing", "error": "n"}
+{"action": null, "name": "安庆综合广播", "url": "http://ytcastmp3.radio.cn/59/stream_11327.mp3?type=1&amp;key=e18d8509c59b4dcad9e9964e8c25d200&amp;time=6b0fac3f", "mark": "PLAY", "status": "Play state: playing", "error": "n"}
+{"action": null, "name": "泉州1059刺桐之声", "url": "http://ytcastmp3.radio.cn/69/stream_11892.mp3?type=1&amp;key=91926aac73a6a3eb42afda81c34e15c4&amp;time=6b0fac43", "mark": "PLAY", "status": "Play state: playing", "error": "n"}
+{"action": null, "name": "黑龙江音乐广播", "url": "https://lhttp.qtfm.cn/live/4969/64k.mp3", "mark": "PLAY", "status": "Play state: playing", "error": "n"}
+{"action": null, "name": "枣庄综合广播", "url": "http://ytcastmp3.radio.cn/70/stream_10999.mp3?type=1&amp;key=ae060fd1c38d661ee7b92f0ae1ab6696&amp;time=6b0fac58", "mark": "PLAY", "status": "Play state: playing", "error": "n"}
+{"action": null, "name": "潍坊交通广播", "url": "http://ytcastmp3.radio.cn/82/stream_10995.mp3?type=1&amp;key=28ba030b3c5d9bbbe94c11cbe3324b90&amp;time=6b0fac58", "mark": "PLAY", "status": "Play state: playing", "error": "n"}

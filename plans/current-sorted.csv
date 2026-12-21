@@ -1,0 +1,151 @@
+﻿#,region,name,url,skytune
+0,中国大陆,CCTV-1 综合,https://piccpndali.v.myalicdn.com/audio/cctv1_2.m3u8,False
+1,中国大陆,CCTV-2 财经,https://piccpndali.v.myalicdn.com/audio/cctv2_2.m3u8,False
+2,中国大陆,CCTV-3 综艺,https://piccpndali.v.myalicdn.com/audio/cctv3_2.m3u8,False
+3,中国大陆,CCTV-4 (欧洲),https://piccpndali.v.myalicdn.com/audio/cctveurope_2.m3u8,False
+4,中国大陆,CCTV-4 (美洲),https://piccpndali.v.myalicdn.com/audio/cctvamerica_2.m3u8,False
+5,中国大陆,CCTV-4 中文国际 亚洲,https://piccpndali.v.myalicdn.com/audio/cctv4_2.m3u8,False
+6,中国大陆,CCTV-5 体育,https://piccpndali.v.myalicdn.com/audio/cctv5_2.m3u8,False
+7,中国大陆,CCTV-5+ 体育赛事,https://piccpndali.v.myalicdn.com/audio/cctv5plus_2.m3u8,False
+8,中国大陆,CCTV-6 电影,https://piccpndali.v.myalicdn.com/audio/cctv6_2.m3u8,False
+9,中国大陆,CCTV-7,https://piccpndali.v.myalicdn.com/audio/cctv7_2.m3u8,False
+10,中国大陆,CCTV-8 电视剧,https://piccpndali.v.myalicdn.com/audio/cctv8_2.m3u8,False
+11,中国大陆,CCTV-9,https://piccpndali.v.myalicdn.com/audio/cctv9_2.m3u8,False
+12,中国大陆,CCTV-10 科教,https://piccpndali.v.myalicdn.com/audio/cctv10_2.m3u8,False
+13,中国大陆,CCTV-11 戏曲,https://piccpndali.v.myalicdn.com/audio/cctv11_2.m3u8,False
+14,中国大陆,CCTV-12 社会与法,https://piccpndali.v.myalicdn.com/audio/cctv12_2.m3u8,False
+15,中国大陆,CCTV-13,https://piccpndali.v.myalicdn.com/audio/cctv13_2.m3u8,False
+16,中国大陆,CCTV-14 少儿,https://piccpndali.v.myalicdn.com/audio/cctv14_2.m3u8,False
+17,中国大陆,CCTV-15,https://piccpndali.v.myalicdn.com/audio/cctv15_2.m3u8,False
+18,中国大陆,CCTV-16 奥林匹克,https://piccpndali.v.myalicdn.com/audio/cctv16_2.m3u8,False
+19,中国大陆,CCTV-17 农业农村,https://piccpndali.v.myalicdn.com/audio/cctv17_2.m3u8,False
+20,中国大陆,CNR1中国之声,http://ngcdn001.cnr.cn/live/zgzs/index.m3u8,False
+21,中国大陆,CNR2经济之声,http://ngcdn002.cnr.cn/live/jjzs/index.m3u8,False
+22,中国大陆,China Radio International 中国国际广播电台,http://sk.cri.cn/am846.m3u8,False
+23,中国大陆,CRI 中文环球广播,****** Channel URL is maintained by Skytune,True
+24,中国大陆,央广中国之声(高码流）,****** Channel URL is maintained by Skytune,True
+25,中国大陆,CGTN,https://english-livebkali.cgtn.com/live/encgtn_0.m3u8,False
+26,中国大陆,CGTN纪录,https://english-livebkali.cgtn.com/live/doccgtn_0.m3u8,False
+27,中国大陆,DLR-3 大连体育广播,https://lhttp.qingting.fm/live/1085/64k.mp3,False
+28,中国大陆,DLR-5 大连少儿广播,https://lhttp.qtfm.cn/live/5022506/64k.mp3,False
+29,中国大陆,FM89.8烟台汽车音乐广播,http://lhttp.qingting.fm/live/5022382/64k.mp3,False
+30,中国大陆,MY FM全国音乐频道·广州,http://lhttp.qingting.fm/live/20194/64k.mp3,False
+31,中国大陆,Shanghai FM 101 上海动感101,https://lhttp.qingting.fm/live/274/64k.mp3,False
+32,中国大陆,上海东广新闻资讯广播,http://lhttp.qingting.fm/live/275/64k.mp3,False
+33,中国大陆,中国乡村之声,https://ngcdn001.cnr.cn/live/xczs/index.m3u8,False
+34,中国大陆,中国交通广播,https://ngcdn001.cnr.cn/live/gsgljtgb/index.m3u8,False
+35,中国大陆,中国古典音乐,****** Channel URL is maintained by Skytune,True
+36,中国大陆,中国教育1,https://piccpndali.v.myalicdn.com/audio/cetv1_2.m3u8,False
+37,中国大陆,中国教育2,https://piccpndali.v.myalicdn.com/audio/cetv2_2.m3u8,False
+38,中国大陆,中国教育3,https://piccpndali.v.myalicdn.com/audio/cetv3_2.m3u8,False
+39,中国大陆,中国教育4,https://piccpndali.v.myalicdn.com/audio/cetv4_2.m3u8,False
+40,中国大陆,中山环保旅游之声·快乐888,https://lhttp.qingting.fm/live/1278/64k.mp3,False
+41,中国大陆,临沂音乐广播,https://lhttp-hw.qtfm.cn:443/live/4017/64k.mp3,False
+42,中国大陆,临海人民广播电台(浙江台州),https://lhttp-hw.qtfm.cn:443/live/5022437/64k.mp3,False
+43,中国大陆,九江综合广播,https://lhttp-hw.qtfm.cn/live/5022729/64k.mp3,False
+44,中国大陆,保定交通频道,https://lhttp.qtfm.cn/live/20168/64k.mp3,False
+45,中国大陆,北京交通广播,https://lhttp.qingting.fm/live/336/64k.mp3,False
+46,中国大陆,北京文艺广播,https://lhttp.qtfm.cn/live/333/64k.mp3,False
+47,中国大陆,北京新闻广播,https://satellitepull.cnr.cn/live/wxbjxwgb/playlist.m3u8,False
+48,中国大陆,华语环球广播,https://sk.cri.cn/hyhq.m3u8,False
+49,中国大陆,南宁交通音乐广播,https://lhttp.qtfm.cn/live/20767/64k.mp3,False
+50,中国大陆,南宁综合广播,https://lhttp.qtfm.cn/live/20358/64k.mp3,False
+51,中国大陆,南昌交通音乐广播,https://lhttp.qtfm.cn/live/1804/64k.mp3,False
+52,中国大陆,厦门经济交通广播,http://lhttp.qingting.fm/live/1738/64k.mp3,False
+53,中国大陆,厦门综合广播,http://lhttp.qingting.fm/live/1737/64k.mp3,False
+54,中国大陆,台海之声,https://ngcdn001.cnr.cn/live/zhzs/index.m3u8,False
+55,中国大陆,吉林音乐广播,https://lhttp-hw.qtfm.cn/live/1831/64k.mp3,False
+56,中国大陆,哈尔滨冰城融媒体电台,https://lhttp-hw.qtfm.cn/live/20212259/64k.mp3,False
+57,中国大陆,哈尔滨古典音乐广播,http://lhttp.qingting.fm/live/5022338/64k.mp3,False
+58,中国大陆,唐山交通文艺广播,https://lhttp.qtfm.cn/live/1659/64k.mp3,False
+59,中国大陆,唐山经济广播,https://lhttp.qtfm.cn/live/15318431/64k.mp3,False
+60,中国大陆,城阳综合广播 青岛广播爱车940,https://lhttp-hw.qtfm.cn/live/5022537/64k.mp3,False
+61,中国大陆,大同交通广播,http://lhttp.qingting.fm/live/5022396/64k.mp3,False
+62,中国大陆,大同新闻综合广播,http://lhttp.qingting.fm/live/20211690/64k.mp3,False
+63,中国大陆,大湾区之声,https://ngcdn001.cnr.cn/live/hxzs/index.m3u8,False
+64,中国大陆,大理市电台苍洱调频,https://lhttp-hw.qtfm.cn/live/1940/64k.mp3,False
+65,中国大陆,大理综合广播,https://lhttp-hw.qtfm.cn/live/20207747/64k.mp3,False
+66,中国大陆,太原交通广播,https://lhttp-hw.qtfm.cn/live/4900/64k.mp3,False
+67,中国大陆,太原经济广播,https://lhttp-hw.qtfm.cn/live/4018/64k.mp3,False
+68,中国大陆,宜昌交通广播,https://lhttp.qingting.fm/live/20563/64k.mp3,False
+69,中国大陆,宜昌都市生活广播,https://lhttp.qingting.fm/live/20567/64k.mp3,False
+70,中国大陆,广东交通之声,https://satellitepull.cnr.cn/live/wxgdycjtt/playlist.m3u8,False
+71,中国大陆,广东新闻广播,https://satellitepull.cnr.cn/live/wxgdxwgb/playlist.m3u8,False
+72,中国大陆,广东音乐之声,https://satellitepull.cnr.cn/live/wxgdyyzs/playlist.m3u8,False
+73,中国大陆,广州市番禺区广播电台,https://lhttp.qtfm.cn/live/20212427/64k.mp3,False
+74,中国大陆,延吉交通之声,https://lhttp-hw.qtfm.cn/live/15318331/64k.mp3,False
+75,中国大陆,徐州农村广播（蜻蜓FM）,https://lhttp-hw.qtfm.cn/live/20211623/64k.mp3,False
+76,中国大陆,成都文化休闲广播,https://lhttp-hw.qtfm.cn/live/4892/64k.mp3,False
+77,中国大陆,文艺之声,https://ngcdn001.cnr.cn/live/wyzs/index.m3u8,False
+78,中国大陆,无锡交通广播,http://lhttp.qingting.fm/live/2780/64k.mp3,False
+79,中国大陆,昆明城市管理广播,https://lhttp.qtfm.cn/live/1936/64k.mp3,False
+80,中国大陆,昆明综合广播,https://lhttp.qtfm.cn/live/1934/64k.mp3,False
+81,中国大陆,景德镇新闻综合广播,https://lhttp.qingting.fm/live/5022025/64k.mp3,False
+82,中国大陆,望城综合广播 长沙925电台,https://lhttp-hw.qtfm.cn/live/5022076/64k.mp3,False
+83,中国大陆,杭州交通经济广播,https://lhttp.qtfm.cn/live/1133/64k.mp3,False
+84,中国大陆,深圳交通广播,https://satellitepull.cnr.cn/live/wxszjjpl/playlist.m3u8,False
+85,中国大陆,深圳新闻频率-先锋898,https://sat-tclive.mp.sztv.com.cn/live/FM898_2026_M.m3u8,False
+86,中国大陆,深圳音乐频率-飞扬971,https://satellitepull.cnr.cn/live/wxszfy971/playlist.m3u8,False
+87,中国大陆,环球资讯广播,https://sk.cri.cn/905.m3u8,False
+88,中国大陆,神州之声,https://ngcdn001.cnr.cn/live/szzs/index.m3u8,False
+89,中国大陆,第一财经广播,https://satellitepull.cnr.cn/live/wx32dycjgb/playlist.m3u8,False
+90,中国大陆,经典音乐广播,https://ngcdn001.cnr.cn/live/dszs/index.m3u8,False
+91,中国大陆,贵阳综合广播,https://lhttp-hw.qingting.fm/live/1773/64k.mp3,False
+92,中国大陆,长三角之声,https://satellitepull.cnr.cn/live/wx32dfgbdt/playlist.m3u8,False
+93,中国大陆,音乐之声,https://ngcdn001.cnr.cn/live/yyzs/index.m3u8,False
+94,中国大陆,龙岗广播,https://lhttp-hw.qingting.fm/live/20160/64k.mp3,False
+95,港澳台,98新闻网,****** Channel URL is maintained by Skytune,True
+96,港澳台,News98九八新聞台,****** Channel URL is maintained by Skytune,True
+97,港澳台,中广流行网,https://stream.rcs.revma.com/s1zttsg3qtzuv,False
+98,港澳台,佳音经典音乐网,****** Channel URL is maintained by Skytune,True
+99,港澳台,台北广播电台FM93.1,https://stream.ginnet.cloud/live0130lo-yfyo/_definst_/fm/playlist.m3u8,False
+100,港澳台,台北廣播電台高碼率源,****** Channel URL is maintained by Skytune,True
+101,港澳台,台湾-News98九八新聞台,****** Channel URL is maintained by Skytune,True
+102,港澳台,台湾FM111,****** Channel URL is maintained by Skytune,True
+103,港澳台,台湾台艺之声,****** Channel URL is maintained by Skytune,True
+104,港澳台,台湾飞碟电台,****** Channel URL is maintained by Skytune,True
+105,港澳台,城市廣播網 台北 90.1,****** Channel URL is maintained by Skytune,True
+106,港澳台,新城知讯台,https://1603884249.rsc.cdn77.org/1603884249/index.m3u8,False
+107,港澳台,新城财经台,https://1716664847.rsc.cdn77.org/1716664847/index.m3u8,False
+108,港澳台,綠邨電台,https://macaofm995.com/hls1/fm995.m3u8,False
+109,港澳台,飞碟电台,https://n12.rcs.revma.com/em90w4aeewzuv,False
+110,港澳台,香港电台普通话台 (HLS),****** Channel URL is maintained by Skytune,True
+111,港澳台,香港电台第一台,https://rthkradio1-live.akamaized.net/hls/live/2035313/radio1/index_64_a.m3u8,False
+112,港澳台,香港电台第三台,https://rthkradio3-live.akamaized.net/hls/live/2040079/radio3/index_64_a.m3u8,False
+113,港澳台,香港电台第二台,https://rthkradio2-live.akamaized.net/hls/live/2040078/radio2/master.m3u8,False
+114,港澳台,香港电台第五台,https://rthkradio5-live.akamaized.net/hls/live/2040081/radio5/index_64_a.m3u8,False
+115,港澳台,香港电台第四台,https://rthkradio4-live.akamaized.net/hls/live/2040080/radio4/master.m3u8,False
+116,港澳台,高雄广播电台FM94.3,https://stream.rcs.revma.com/pet2dvug1bkvv,False
+117,亚洲其它,AIR1 印度全印电台,https://maestro.emfcdn.com/stream_for/air1/airable/aac,False
+118,亚洲其它,AsiaFM HD音乐台,****** Channel URL is maintained by Skytune,True
+119,亚洲其它,新加坡中文音乐台,****** Channel URL is maintained by Skytune,True
+120,欧洲,BBC London 94.9,https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/audio_syndication_low_sbr_v1/ak/bbc_london.m3u8,False
+121,欧洲,BBC Radio 1,https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/cf/bbc_radio_one.m3u8,False
+122,欧洲,BBC Radio 2,https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/cf/bbc_radio_two.m3u8,False
+123,欧洲,BBC Radio 3,https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/cf/bbc_radio_three.m3u8,False
+124,欧洲,BBC Radio 4 FM,https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/cf/bbc_radio_fourfm.m3u8,False
+125,欧洲,BBC Radio 5 live,https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/cf/bbc_radio_five_live.m3u8,False
+126,欧洲,BBC Radio 6 Music,https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/pc_hd_abr_v2/cf/bbc_6music.m3u8,False
+127,欧洲,BBC World Service,https://stream.live.vc.bbcmedia.co.uk/bbc_world_service,False
+128,欧洲,Bylgjan 98.9 FM,****** Channel URL is maintained by Skytune,True
+129,欧洲,CCN塞浦路斯中文电台,****** Channel URL is maintained by Skytune,True
+130,欧洲,FreeQuenns,****** Channel URL is maintained by Skytune,True
+131,欧洲,OE1,****** Channel URL is maintained by Skytune,True
+132,欧洲,ORF FM4,****** Channel URL is maintained by Skytune,True
+133,欧洲,ORF Radio Karnten,****** Channel URL is maintained by Skytune,True
+134,欧洲,Radio 21 - 107.6 Bremen,****** Channel URL is maintained by Skytune,True
+135,欧洲,Radio Technikum City,****** Channel URL is maintained by Skytune,True
+136,欧洲,Radio Weser 90.7 FM,****** Channel URL is maintained by Skytune,True
+137,欧洲,Soundtales Productions,****** Channel URL is maintained by Skytune,True
+138,欧洲,德国电影音乐台2,****** Channel URL is maintained by Skytune,True
+139,美洲,3ABN,****** Channel URL is maintained by Skytune,True
+140,美洲,KNLS 生命之光广播电台,https://stream.radiojar.com/z3ctv2zxm2zuv.m4a,False
+141,美洲,News 104.5 - WOKV,****** Channel URL is maintained by Skytune,True
+142,美洲,美国中文电台,****** Channel URL is maintained by Skytune,True
+143,大洋洲,SBS中文普通话广播,****** Channel URL is maintained by Skytune,True
+144,其它,959年代音乐怀旧好声音,****** Channel URL is maintained by Skytune,True
+145,其它,A1 中文电台,****** Channel URL is maintained by Skytune,True
+146,其它,世界广播网英语直播,****** Channel URL is maintained by Skytune,True
+147,其它,亚太电台,****** Channel URL is maintained by Skytune,True
+148,其它,心灵SPA助眠音乐,****** Channel URL is maintained by Skytune,True
+149,其它,怀旧金曲959,****** Channel URL is maintained by Skytune,True

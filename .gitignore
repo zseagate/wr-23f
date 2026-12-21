@@ -1,0 +1,14 @@
+# 第三方源码仓库（71MB，从 GitHub 克隆/下载的原始数据，可重新获取）
+repos/
+
+# 生成物（可由 tools/ 重新生成）
+tools/__pycache__/
+lists/export/
+lists/import/
+*.tgz
+*.out
+*.log
+
+# 系统杂项
+.DS_Store
+Thumbs.db
