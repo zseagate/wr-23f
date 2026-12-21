@@ -11,10 +11,14 @@
   python3 tools/verify_play.py --index 75      # 验证指定索引
   python3 tools/verify_play.py --plan plans/final-150.json
 """
-import argparse, json, os, re, sys, time, urllib.request
+import argparse, os, json, os, re, sys, time, urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DEVICE = "http://192.168.9.106"
+DEVICE = os.environ.get("WR23F_DEVICE_IP")
+if not DEVICE:
+    raise SystemExit('请先设置设备 IP：export WR23F_DEVICE_IP=<设备局域网IP>，'
+                     '例如 export WR23F_DEVICE_IP=192.168.x.x')
+DEVICE = "http://" + DEVICE
 UA = "Mozilla/5.0"
 
 

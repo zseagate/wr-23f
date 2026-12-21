@@ -6,7 +6,7 @@
   python3 tools/prune_device.py            # 演练：只报告
   python3 tools/prune_device.py --apply    # 真正删除失效频道（自动备份）
 """
-import argparse, json, os, re, sys, time, urllib.request, urllib.parse
+import argparse, os, json, os, re, sys, time, urllib.request, urllib.parse
 from concurrent.futures import ThreadPoolExecutor
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -14,7 +14,11 @@ from validate import probe  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LISTS = os.path.join(ROOT, "lists")
-DEVICE = "http://192.168.9.106"
+DEVICE = os.environ.get("WR23F_DEVICE_IP")
+if not DEVICE:
+    raise SystemExit('请先设置设备 IP：export WR23F_DEVICE_IP=<设备局域网IP>，'
+                     '例如 export WR23F_DEVICE_IP=192.168.x.x')
+DEVICE = "http://" + DEVICE
 UA = "Mozilla/5.0"
 
 

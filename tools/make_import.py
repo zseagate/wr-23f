@@ -14,7 +14,11 @@ import json, os, sys, collections
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LISTS = os.path.join(ROOT, "lists")
 OUT = os.path.join(LISTS, "import")
-DEVICE = "http://192.168.9.106"
+DEVICE = os.environ.get("WR23F_DEVICE_IP")
+if not DEVICE:
+    raise SystemExit('请先设置设备 IP：export WR23F_DEVICE_IP=<设备局域网IP>，'
+                     '例如 export WR23F_DEVICE_IP=192.168.x.x')
+DEVICE = "http://" + DEVICE
 
 PROJECTS = [
     (1, "netradio", "OPEN96/NetRadio"),

@@ -6,12 +6,16 @@
   python3 tools/verify_write.py                      # 用默认测试台
   python3 tools/verify_write.py --url <URL> --name <名称>
 """
-import argparse, os, re, sys, time, urllib.request, urllib.parse
+import argparse, os, os, re, sys, time, urllib.request, urllib.parse
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from import_to_wr23f import get, post, device_list  # noqa: E402
 
-DEVICE = "http://192.168.9.106"
+DEVICE = os.environ.get("WR23F_DEVICE_IP")
+if not DEVICE:
+    raise SystemExit('请先设置设备 IP：export WR23F_DEVICE_IP=<设备局域网IP>，'
+                     '例如 export WR23F_DEVICE_IP=192.168.x.x')
+DEVICE = "http://" + DEVICE
 
 TESTS = [
     ("测试-听FM福州", "https://lhttp.qtfm.cn/live/5025/64k.mp3"),

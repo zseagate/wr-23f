@@ -4,7 +4,8 @@
 LOG=/tmp/opencode/device-resume.log
 : > "$LOG"
 while true; do
-  if ping -c1 -W1 192.168.9.106 >/dev/null 2>&1; then
+  DEVICE_IP="${WR23F_DEVICE_IP:?请先 export WR23F_DEVICE_IP=<设备局域网IP>}"
+  if ping -c1 -W1 "$DEVICE_IP" >/dev/null 2>&1; then
     echo "$(date +%H:%M:%S) device UP, 等待 20 秒让 Web 服务稳定" >> "$LOG"
     sleep 20
     echo "---- 审计收藏表（只读） ----" >> "$LOG"

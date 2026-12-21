@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""把频道写入 WR-23F (192.168.9.106) 的收藏列表。
+"""把频道写入 WR-23F 设备的收藏列表。
 
 用到固件自身的接口（与网页"添加频道"同一路径）：
   POST addCh.cgi?EX=0   chName / chUrl / chCountry / chGenre
@@ -10,10 +10,14 @@
   python3 tools/import_to_wr23f.py --list lists/validated.jsonl --apply
   python3 tools/import_to_wr23f.py --list ... --max 20 --dry-run
 """
-import argparse, json, os, re, sys, time, urllib.request, urllib.parse
+import argparse, os, json, os, re, sys, time, urllib.request, urllib.parse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DEVICE = "http://192.168.9.106"
+DEVICE = os.environ.get("WR23F_DEVICE_IP")
+if not DEVICE:
+    raise SystemExit('请先设置设备 IP：export WR23F_DEVICE_IP=<设备局域网IP>，'
+                     '例如 export WR23F_DEVICE_IP=192.168.x.x')
+DEVICE = "http://" + DEVICE
 UA = "Mozilla/5.0"
 
 

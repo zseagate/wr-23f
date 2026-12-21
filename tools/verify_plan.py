@@ -17,13 +17,17 @@
   python3 tools/verify_plan.py --action add    # 只验证新增
   python3 tools/verify_plan.py --limit 10      # 只测前 10 条
 """
-import argparse, json, os, sys, time
+import argparse, os, json, os, sys, time
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from import_to_wr23f import get, post, device_list  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DEVICE = "http://192.168.9.106"
+DEVICE = os.environ.get("WR23F_DEVICE_IP")
+if not DEVICE:
+    raise SystemExit('请先设置设备 IP：export WR23F_DEVICE_IP=<设备局域网IP>，'
+                     '例如 export WR23F_DEVICE_IP=192.168.x.x')
+DEVICE = "http://" + DEVICE
 BATCH = 8
 
 

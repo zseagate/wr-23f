@@ -1,7 +1,53 @@
-# WR-23F 频道列表工坊
+# WR-23F 网络收音机收藏工坊
 
-为 `192.168.9.106`（Espressif ESP32 / Skytune 固件 / `ec-web-httpd 0.1`）整理可用网络电台频道，
-并提供直接写入设备收藏的脚本。
+为 WR-23F 网络收音机整理、探活、排序、写入网络电台频道的完整工具链：
+从 6 个 GitHub 公开仓库 + COOL Radio 公开订阅抽取候选 → 实测探活 →
+按「地区 + 拼音」排序 → 一键写入设备收藏 → 定期清扫失效/不稳定台。
+
+设备当前 **150 条（满）**，按地区块 + 组内拼音排好：
+大陆 95 → 港澳台 22 → 欧洲 19 → 其它 6 → 美洲 4 → 亚洲其它 3 → 大洋洲 1。
+全过程排查记录见 [`排查报告.md`](排查报告.md)。
+
+## 硬件：WR-23F 网络收音机
+
+| 项 | 说明 |
+|---|---|
+| 平台 | Espressif ESP32 方案的网络收音机 |
+| 固件 | Skytune（Web 服务器 `ec-web-httpd 0.1`，HTTP 端口 80） |
+| 管理方式 | 浏览器打开设备 Web 页面；脚本走与网页相同的 CGI 接口 |
+| 收藏容量 | **150 条**（名称 ≤ 47 字节、URL ≤ 255 字节、国家/类型必须取自 `/php/get_CG.php` 下拉项） |
+
+**使用要点（实测固件行为）**
+
+- **单连接 httpd**：设备同一时刻只处理一个 HTTP 请求，并发会 `Empty reply`；
+  脚本里写/删/移动之间要 `sleep 0.3`。
+- **Skytune 云托管台**：部分收藏 URL 是占位符 `****** Channel URL is maintained by
+  Skytune`，真实流由云端解析——`connecting to server` 是云解析中间态，
+  `server disconnected` 是云端拒绝/失效；云台一旦误删**无法按名字程序重加**。
+- **播放状态机**：`connecting to server → buffering → playing`；HLS 慢启动台
+  （CCTV/BBC/RTHK 等）起播要 15–60 秒，探活窗口要按台自适应。
+- **硬错误**：`Unsupported MIME type` 是确定性故障（固件不支持该容器/编码），重试无意义，直接换源。
+- **稳定性**：部分源时好时坏（`server disconnected` 偶发），按「最多播 3 次、任一次
+  disconnected 即删」的标准清扫。
+- **网络**：设备到局域网实测吞吐约 200 kbps，选 ≤ 128 kbps 的流；设备偶尔 httpd
+  卡死掉线（ping 通但 HTTP 无响应），需断电重启。
+
+**收藏组织**：地区块（中国大陆 → 港澳台 → 亚洲其它 → 欧洲 → 美洲 → 大洋洲 →
+中东 → 非洲 → 其它）+ 组内拼音（`pypinyin`），大陆组内 CCTV/CNR/CRI 优先。
+
+## 快速开始
+
+```bash
+# 设备 IP 不入库，运行前设置一次
+export WR23F_DEVICE_IP=<设备局域网IP>
+
+# 设备侧操作（全部默认演练，加 --apply 才真正写设备，且先自动备份）
+python3 tools/fill_cool.py             # 演练：plans/cool-fill.json 的 45 条精选
+python3 tools/fill_cool.py --apply     # 写入 + 重排 + 校验
+python3 tools/purge_unstable.py --apply  # 稳定性清扫（任一次 disconnected 即删）
+python3 tools/purge_mime.py --apply    # MIME 硬错误清扫
+python3 tools/verify_skytune.py        # Skytune 台逐条设备实播验证
+```
 
 ## 目录结构
 
@@ -41,12 +87,11 @@ tools/purge_mime.py     扫描报「Unsupported MIME type」等硬错误的台�
 tools/cool_radio.py    解析 COOL Radio 公开订阅 -> 直链候选 -> 自适应探活（结果 lists/cool-cn-probed.jsonl）
 tools/fill_cool.py     把 plans/cool-fill.json 的 COOL Radio 精选 45 条写入设备并重排（演练/--apply）
 tools/plan_new.py       挑选适合写入设备的新频道 -> plans/new-channels.*
-tools/import_to_wr23f.py 把频道写入设备收藏（addCh.cgi）
+tools/import_to_wr23f.py 把频道写入设备收藏（addCh.cgi；设备 IP 从 WR23F_DEVICE_IP 读）
 tools/subset.py         从 receiver 的大库里挑优先验证子集
-lists/                  生成的各类列表
-lists/import/           6 个项目各自的可导入文件（m3u / csv / 一键脚本）
-plans/                  替换方案与新增候选
-repos/                  拉取的仓库快照（用于复现）
+lists/                  生成的各类列表（来源数据、探活结果、设备备份）
+plans/                  替换方案与新增候选、当前排序快照
+repos/                  拉取的仓库快照（已 gitignore，可重新获取）
 ```
 
 ## 六个来源
@@ -59,6 +104,11 @@ repos/                  拉取的仓库快照（用于复现）
 | 4 | andy8401/mygo-music-cnradio | 云听 `ytmsout.radio.cn` 签名接口 | 974 | 863 |
 | 5 | kainy/radio | `radioinfo.js` | 189 | **0**（数据已完全过期） |
 | 6 | EchoMusic-org/tingfm-radio | `data.json` + 听FM 实时流接口 | 1,497 | 943 |
+
+另有 **COOL Radio 公开订阅**（`https://cooltv.top/radio_public.json`，需浏览器 UA +
+`Referer: https://cooltv.top/` 否则 403；中国条目 1369，直链存活 451，
+见 `tools/cool_radio.py`）。订阅里大量 `/api/stream`、`/proxy`、`/tv` 中转线路
+必须带 Referer，设备不可用，只能取非 cooltv.top 的直链。
 
 ## 可导入文件
 
@@ -138,10 +188,6 @@ python3 tools/import_to_wr23f.py --list lists/validated.jsonl --max 30 --apply  
 
 ## 注意
 
-- **2026-12-02 17:00 左右设备掉线**（ping 不通，MAC `94:b9:7e:fd:0c:24` 仍在 ARP 表里），
-  疑似连续切流时固件崩溃或 Wi-Fi 掉线。需要人工上电后再跑 `--apply` 类命令。
-  重新上电后先跑 `python3 tools/verify_recheck.py --audit --apply`
-  清掉上一轮可能残留的测试台（首批"写 8 条只看到 7 条"，SBS Radio 1 可能没被删）。
 - **删除/移动要用"当前"索引**：`delCh.cgi?CI=` 用的是读表时的索引，删若干条后索引会前移。
   先删一批再按旧索引删另一批会删错（2026-12-02 晚因此误删 7 个 Skytune 台，
   已用 `tools/repair_cleanup.py` 修复并重排；Skytune 云托管台无法按名字程序重加）。
@@ -149,7 +195,7 @@ python3 tools/import_to_wr23f.py --list lists/validated.jsonl --max 30 --apply  
   其余 BBC（Radio 1/2/3/4/5/6、London）必须用官方
   `https://a.files.bbci.co.uk/ms6/live/3441A116-.../simulcast/hls/nonuk/.../bbc_*.m3u8`，
   `cleanup_sort.py` 已自动升级，实测设备 PLAY。
-- 云听（项目 4）与听FM（项目 6）的流地址带 `key`/`time` 签名，会过期；
+- **云听（项目 4）与听FM（项目 6）的流地址带 `key`/`time` 签名，会过期**；
   重新跑 `tools/extract.py mygo` 或 `tools/extract_tingfm2.py` 即可拿到新地址。
 - 听FM 的源站 `tingfm.net` 按 IP 限流（`Too Many Requests. Blocked By IP`），
   必须经 `r.jina.ai` 代理；代理本身也有每 IP 限流（429 + `retryAfter`），

@@ -20,7 +20,11 @@ from manual_fixes import MANUAL_REPLACEMENTS, NO_ALTERNATIVE  # noqa: E402
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LISTS = os.path.join(ROOT, "lists")
 PLANS = os.path.join(ROOT, "plans")
-DEVICE = "http://192.168.9.106"
+DEVICE = os.environ.get("WR23F_DEVICE_IP")
+if not DEVICE:
+    raise SystemExit('请先设置设备 IP：export WR23F_DEVICE_IP=<设备局域网IP>，'
+                     '例如 export WR23F_DEVICE_IP=192.168.x.x')
+DEVICE = "http://" + DEVICE
 UA = "Mozilla/5.0"
 
 # 设备上失效台 -> 替代规则（按名称关键词）

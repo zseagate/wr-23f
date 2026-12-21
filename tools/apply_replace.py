@@ -11,14 +11,18 @@
   python3 tools/apply_replace.py            # 演练
   python3 tools/apply_replace.py --apply    # 真正写入
 """
-import argparse, json, os, re, sys, time, urllib.request, urllib.parse
+import argparse, os, json, os, re, sys, time, urllib.request, urllib.parse
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from manual_fixes import NO_ALTERNATIVE  # noqa: E402
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PLANS = os.path.join(ROOT, "plans")
-DEVICE = "http://192.168.9.106"
+DEVICE = os.environ.get("WR23F_DEVICE_IP")
+if not DEVICE:
+    raise SystemExit('请先设置设备 IP：export WR23F_DEVICE_IP=<设备局域网IP>，'
+                     '例如 export WR23F_DEVICE_IP=192.168.x.x')
+DEVICE = "http://" + DEVICE
 UA = "Mozilla/5.0"
 
 

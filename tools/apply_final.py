@@ -11,12 +11,16 @@
   python3 tools/apply_final.py            # 演练：只打印将要执行的操作
   python3 tools/apply_final.py --apply    # 真正写入（会先自动备份）
 """
-import argparse, json, os, re, sys, time, urllib.request, urllib.parse
+import argparse, os, json, os, re, sys, time, urllib.request, urllib.parse
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PLANS = os.path.join(ROOT, "plans")
 LISTS = os.path.join(ROOT, "lists")
-DEVICE = "http://192.168.9.106"
+DEVICE = os.environ.get("WR23F_DEVICE_IP")
+if not DEVICE:
+    raise SystemExit('请先设置设备 IP：export WR23F_DEVICE_IP=<设备局域网IP>，'
+                     '例如 export WR23F_DEVICE_IP=192.168.x.x')
+DEVICE = "http://" + DEVICE
 UA = "Mozilla/5.0"
 
 
