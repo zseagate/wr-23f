@@ -208,6 +208,4 @@ python3 tools/import_to_wr23f.py --list lists/validated.jsonl --max 30 --apply  
 
 ---
 
-公众号文章（客户视角实践复盘，配封面/内文图）存放在工作目录 `wechat-articles/<项目名>/`，发布物料不入库。
-
 GitHub 镜像：<https://github.com/zseagate/wr-23f>
