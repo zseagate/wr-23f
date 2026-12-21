@@ -159,3 +159,7 @@ python3 tools/import_to_wr23f.py --list lists/validated.jsonl --max 30 --apply  
   优先用 `ytcastmp3.radio.cn` 的 MP3 直链（项目 4 已提供）。
 - 项目 4、6 的 HLS 源依赖 ESP32 固件的 HLS 支持，实测可播放；若出现断流，
   优先换项目 2/3 中的 MP3 直连流。
+
+---
+
+GitHub 镜像：<https://github.com/zseagate/wr-23f>
